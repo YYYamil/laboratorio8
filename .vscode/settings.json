@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "limits": "c",
+        "stdint.h": "c",
+        "clock.h": "c",
+        "cstdint": "c"
+    }
+}
